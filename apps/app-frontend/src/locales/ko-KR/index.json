@@ -4481,6 +4481,24 @@
   "onboarding-checklist.title": {
     "message": "시작하기"
   },
+  "onboarding-checklist.welcome": {
+    "message": "환영합니다"
+  },
+  "onboarding-checklist.skip": {
+    "message": "건너뛰기"
+  },
+  "onboarding-checklist.continue": {
+    "message": "계속"
+  },
+  "onboarding-checklist.back": {
+    "message": "뒤로"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "언어 선택"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "앱 디렉토리"
+  },
   "project.server.status.offline": {
     "message": "오프라인"
   },

@@ -1063,5 +1063,26 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "Numai modurile de pe partea clientului pot fi adăugate la instanța serverului"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "Bun venit"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Sari peste"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Continuă"
+  },
+  "onboarding-checklist.back": {
+    "message": "Înapoi"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Selectează limba"
+  },
+  "onboarding-checklist.title": {
+    "message": "Începe"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Directorul aplicației"
   }
 }

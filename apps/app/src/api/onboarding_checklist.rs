@@ -4,11 +4,20 @@ use theseus::prelude::*;
 
 pub fn init<R: tauri::Runtime>() -> TauriPlugin<R> {
     tauri::plugin::Builder::new("onboarding-checklist")
-        .invoke_handler(tauri::generate_handler![get_onboarding_checklist])
+        .invoke_handler(tauri::generate_handler![
+            get_onboarding_checklist,
+            hide_onboarding_checklist
+        ])
         .build()
 }
 
 #[tauri::command]
 pub async fn get_onboarding_checklist() -> Result<OnboardingChecklist> {
     Ok(onboarding_checklist::get().await?)
+}
+
+#[tauri::command]
+pub async fn hide_onboarding_checklist() -> Result<()> {
+    onboarding_checklist::hide().await?;
+    Ok(())
 }

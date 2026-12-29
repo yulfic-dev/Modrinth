@@ -4115,6 +4115,24 @@
   "onboarding-checklist.title": {
     "message": "Başlarken"
   },
+  "onboarding-checklist.welcome": {
+    "message": "Hoş geldiniz"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Atla"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Devam et"
+  },
+  "onboarding-checklist.back": {
+    "message": "Geri"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Dilinizi seçin"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Uygulama dizini"
+  },
   "search.filter.locked.instance": {
     "message": "Kurulum tarafından sağlanan"
   },

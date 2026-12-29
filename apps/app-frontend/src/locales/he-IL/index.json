@@ -2537,6 +2537,24 @@
   "onboarding-checklist.title": {
     "message": "בואו נתחיל"
   },
+  "onboarding-checklist.welcome": {
+    "message": "ברוכים הבאים"
+  },
+  "onboarding-checklist.skip": {
+    "message": "דלג"
+  },
+  "onboarding-checklist.continue": {
+    "message": "המשך"
+  },
+  "onboarding-checklist.back": {
+    "message": "חזור"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "בחר את השפה שלך"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "תיקיית האפליקציה"
+  },
   "project.server.status.offline": {
     "message": "לא מקוון"
   },

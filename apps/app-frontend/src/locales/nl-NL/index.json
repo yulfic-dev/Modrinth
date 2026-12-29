@@ -4328,6 +4328,24 @@
   "onboarding-checklist.title": {
     "message": "Aan de slag"
   },
+  "onboarding-checklist.welcome": {
+    "message": "Welkom"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Overslaan"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Doorgaan"
+  },
+  "onboarding-checklist.back": {
+    "message": "Terug"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Selecteer je taal"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "App-map"
+  },
   "project.server.status.offline": {
     "message": "Offline"
   },

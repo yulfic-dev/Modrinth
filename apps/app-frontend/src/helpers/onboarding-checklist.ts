@@ -7,3 +7,7 @@ export type { OnboardingChecklist }
 export async function getOnboardingChecklist(): Promise<OnboardingChecklist> {
 	return await invoke('plugin:onboarding-checklist|get_onboarding_checklist')
 }
+
+export async function hideOnboardingChecklist(): Promise<void> {
+	await invoke('plugin:onboarding-checklist|hide_onboarding_checklist')
+}

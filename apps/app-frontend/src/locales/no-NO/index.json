@@ -829,5 +829,26 @@
   },
   "search.filter.locked.instance.sync": {
     "message": "Synkroniser med instans"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "Velkommen"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Hopp over"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Fortsett"
+  },
+  "onboarding-checklist.back": {
+    "message": "Tilbake"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Velg språk"
+  },
+  "onboarding-checklist.title": {
+    "message": "Kom i gang"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "App-katalog"
   }
 }

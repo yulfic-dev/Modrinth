@@ -4742,6 +4742,24 @@
   "onboarding-checklist.title": {
     "message": "Pierwsze kroki"
   },
+  "onboarding-checklist.welcome": {
+    "message": "Witamy"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Pomiń"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Kontynuuj"
+  },
+  "onboarding-checklist.back": {
+    "message": "Wstecz"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Wybierz język"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Katalog aplikacji"
+  },
   "project.creators.card.organization": {
     "message": "Organizacja"
   },

@@ -3727,5 +3727,26 @@
   },
   "settings.sidebar.label.display": {
     "message": "Zobrazení"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "Vítejte"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Přeskočit"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Pokračovat"
+  },
+  "onboarding-checklist.back": {
+    "message": "Zpět"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Vyberte svůj jazyk"
+  },
+  "onboarding-checklist.title": {
+    "message": "Začínáme"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Adresář aplikace"
   }
 }

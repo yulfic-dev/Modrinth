@@ -1450,5 +1450,26 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "Voit lisätä vain paikallisia modeja palvelin instanssiin"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "Tervetuloa"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Ohita"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Jatka"
+  },
+  "onboarding-checklist.back": {
+    "message": "Takaisin"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Valitse kielesi"
+  },
+  "onboarding-checklist.title": {
+    "message": "Aloitetaan"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Sovellushakemisto"
   }
 }

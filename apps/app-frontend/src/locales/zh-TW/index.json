@@ -4802,6 +4802,24 @@
   "onboarding-checklist.title": {
     "message": "開始使用"
   },
+  "onboarding-checklist.welcome": {
+    "message": "歡迎"
+  },
+  "onboarding-checklist.skip": {
+    "message": "跳過"
+  },
+  "onboarding-checklist.continue": {
+    "message": "繼續"
+  },
+  "onboarding-checklist.back": {
+    "message": "返回"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "選擇您的語言"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "應用程式目錄"
+  },
   "project.creators.card.organization": {
     "message": "組織"
   },

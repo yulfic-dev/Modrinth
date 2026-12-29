@@ -955,5 +955,26 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "Anda hanya dapat menambahkan mod sisi klien pada instans server"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "Selamat datang"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Lewati"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Lanjutkan"
+  },
+  "onboarding-checklist.back": {
+    "message": "Kembali"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Pilih bahasa Anda"
+  },
+  "onboarding-checklist.title": {
+    "message": "Memulai"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Direktori aplikasi"
   }
 }

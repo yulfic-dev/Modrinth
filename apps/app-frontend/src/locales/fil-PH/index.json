@@ -706,5 +706,26 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "Mga mod sa panig ng client lamang ang maidadaragdag sa instansiyang server"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "Maligayang pagdating"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Laktawan"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Magpatuloy"
+  },
+  "onboarding-checklist.back": {
+    "message": "Bumalik"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Piliin ang iyong wika"
+  },
+  "onboarding-checklist.title": {
+    "message": "Magsimula"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Direktoryo ng app"
   }
 }

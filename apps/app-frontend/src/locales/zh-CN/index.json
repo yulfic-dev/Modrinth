@@ -4766,6 +4766,24 @@
   "onboarding-checklist.title": {
     "message": "新手引导"
   },
+  "onboarding-checklist.welcome": {
+    "message": "欢迎"
+  },
+  "onboarding-checklist.skip": {
+    "message": "跳过"
+  },
+  "onboarding-checklist.continue": {
+    "message": "继续"
+  },
+  "onboarding-checklist.back": {
+    "message": "返回"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "选择您的语言"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "应用目录"
+  },
   "project.creators.card.organization": {
     "message": "组织"
   },

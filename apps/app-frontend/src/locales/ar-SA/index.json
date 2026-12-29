@@ -3857,6 +3857,24 @@
   "onboarding-checklist.title": {
     "message": "ابدأ ألان"
   },
+  "onboarding-checklist.welcome": {
+    "message": "مرحباً"
+  },
+  "onboarding-checklist.skip": {
+    "message": "تخطي"
+  },
+  "onboarding-checklist.continue": {
+    "message": "متابعة"
+  },
+  "onboarding-checklist.back": {
+    "message": "رجوع"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "اختر لغتك"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "دليل التطبيق"
+  },
   "search.filter.locked.instance": {
     "message": "مقدَّم من النسخة"
   },

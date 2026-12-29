@@ -2,13 +2,22 @@ use crate::State;
 use crate::event::emit::emit_onboarding_checklist;
 use crate::state::{
     OnboardingChecklist, OnboardingChecklistItem, get_onboarding_checklist,
-    mark_onboarding_checklist_item,
+    mark_onboarding_checklist_item, hide_onboarding_checklist,
 };
 
 #[tracing::instrument]
 pub async fn get() -> crate::Result<OnboardingChecklist> {
     let state = State::get().await?;
     get_onboarding_checklist(&state.pool).await
+}
+
+#[tracing::instrument]
+pub async fn hide() -> crate::Result<()> {
+    let state = State::get().await?;
+    hide_onboarding_checklist(&state.pool).await?;
+    let checklist = get_onboarding_checklist(&state.pool).await?;
+    emit_onboarding_checklist(checklist).await?;
+    Ok(())
 }
 
 #[tracing::instrument]

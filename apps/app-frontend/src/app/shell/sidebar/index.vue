@@ -9,7 +9,6 @@ import FriendsList from '@/features/friends/friends-list/index.vue'
 import AccountsCard from '@/features/minecraft-accounts/accounts-card.vue'
 import type { MinecraftAccountsActions } from '@/features/minecraft-accounts/context'
 import NewsSidebar from '@/features/news/news-sidebar.vue'
-import OnboardingChecklist from '@/features/onboarding/checklist.vue'
 import type { ModrinthCredentials } from '@/helpers/mr_auth'
 import { injectOnboardingChecklist } from '@/providers/onboarding-checklist'
 
@@ -104,11 +103,6 @@ const messages = defineMessages({
 				class="app-sidebar-scrollable relative min-h-0 grow shrink"
 				data-overlayscrollbars-initialize
 			>
-				<OnboardingChecklist
-					@create-instance="emit('create-instance')"
-					@login-minecraft="accounts?.login()"
-					@login-modrinth="emit('login-modrinth')"
-				/>
 				<div
 					id="sidebar-teleport-target"
 					class="sidebar-teleport-content empty:hidden"

@@ -4655,6 +4655,24 @@
   "onboarding-checklist.title": {
     "message": "はじめる"
   },
+  "onboarding-checklist.welcome": {
+    "message": "ようこそ"
+  },
+  "onboarding-checklist.skip": {
+    "message": "スキップ"
+  },
+  "onboarding-checklist.continue": {
+    "message": "続ける"
+  },
+  "onboarding-checklist.back": {
+    "message": "戻る"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "言語を選択"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "アプリディレクトリ"
+  },
   "project.creators.card.organization": {
     "message": "組織"
   },

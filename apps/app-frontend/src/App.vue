@@ -120,6 +120,7 @@ import SharedInstanceLockNotice from '@/features/instances/SharedInstanceLockNot
 import { maxMemoryQueryOptions } from '@/features/java/queries'
 import SharedInstanceModals from '@/features/library/shared-instances/SharedInstanceModals.vue'
 import { provideMinecraftAccounts } from '@/features/minecraft-accounts/context'
+import OnboardingChecklist from '@/features/onboarding/checklist.vue'
 import AppSettingsModal from '@/features/settings/app-settings-modal/index.vue'
 import { provideSettingsActions } from '@/features/settings/settings-actions'
 import NewUpdateModal from '@/features/updates/new-update-modal/index.vue'
@@ -2266,6 +2267,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 			@login-modrinth="signIn"
 		/>
 	</div>
+	<OnboardingChecklist />
 	<I18nDebugPanel />
 	<NotificationPanel
 		:has-sidebar="sidebarVisible"

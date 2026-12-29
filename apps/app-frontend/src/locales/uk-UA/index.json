@@ -4481,6 +4481,24 @@
   "onboarding-checklist.title": {
     "message": "Для початку"
   },
+  "onboarding-checklist.welcome": {
+    "message": "Вітаємо"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Пропустити"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Продовжити"
+  },
+  "onboarding-checklist.back": {
+    "message": "Назад"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Оберіть мову"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Директорія застосунку"
+  },
   "project.server.status.offline": {
     "message": "Поза мережею"
   },

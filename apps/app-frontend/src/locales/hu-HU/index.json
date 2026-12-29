@@ -4136,6 +4136,24 @@
   "onboarding-checklist.title": {
     "message": "Első lépések"
   },
+  "onboarding-checklist.welcome": {
+    "message": "Üdvözlünk"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Kihagyás"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Folytatás"
+  },
+  "onboarding-checklist.back": {
+    "message": "Vissza"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Válaszd ki a nyelvet"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Alkalmazás könyvtár"
+  },
   "search.filter.locked.instance": {
     "message": "Pédány által megadva"
   },

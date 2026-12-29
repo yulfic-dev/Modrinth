@@ -1150,5 +1150,26 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "Kun klient-sided mods kan blive tilføjet til denne server instance"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "Velkommen"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Spring over"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Fortsæt"
+  },
+  "onboarding-checklist.back": {
+    "message": "Tilbage"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Vælg dit sprog"
+  },
+  "onboarding-checklist.title": {
+    "message": "Kom i gang"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "App-mappe"
   }
 }

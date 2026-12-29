@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n                UPDATE onboarding_checklist\n                SET show_checklist = FALSE\n                WHERE id = 0\n                ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "4bc8069358dc39db8d416df56b189e7deafea7e1c50c7f94a59cd2b47523fefd"
+}

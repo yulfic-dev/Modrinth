@@ -1387,5 +1387,26 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "Samo modovi za kliente mogu biti dodani na instancu servera"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "Dobrodošli"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Preskoči"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Nastavi"
+  },
+  "onboarding-checklist.back": {
+    "message": "Nazad"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Izaberite jezik"
+  },
+  "onboarding-checklist.title": {
+    "message": "Početak"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Direktorijum aplikacije"
   }
 }

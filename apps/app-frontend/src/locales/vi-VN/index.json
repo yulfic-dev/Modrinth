@@ -3938,6 +3938,24 @@
   "onboarding-checklist.title": {
     "message": "Bắt đầu"
   },
+  "onboarding-checklist.welcome": {
+    "message": "Chào mừng"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Bỏ qua"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Tiếp tục"
+  },
+  "onboarding-checklist.back": {
+    "message": "Quay lại"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Chọn ngôn ngữ của bạn"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Thư mục ứng dụng"
+  },
   "search.filter.locked.instance": {
     "message": "Do bản cài đặt cung cấp"
   },

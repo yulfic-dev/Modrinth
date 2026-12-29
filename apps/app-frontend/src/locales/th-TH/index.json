@@ -1291,5 +1291,26 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "สามารถลงได้แค่ม็อดฝั่งผู้เล่นในโปรไฟล์เกมนี้"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "ยินดีต้อนรับ"
+  },
+  "onboarding-checklist.skip": {
+    "message": "ข้าม"
+  },
+  "onboarding-checklist.continue": {
+    "message": "ดำเนินการต่อ"
+  },
+  "onboarding-checklist.back": {
+    "message": "ย้อนกลับ"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "เลือกภาษาของคุณ"
+  },
+  "onboarding-checklist.title": {
+    "message": "เริ่มต้นใช้งาน"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "ไดเรกทอรีแอป"
   }
 }

@@ -4796,6 +4796,24 @@
   "onboarding-checklist.title": {
     "message": "Начало работы"
   },
+  "onboarding-checklist.welcome": {
+    "message": "Добро пожаловать"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Пропустить"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Продолжить"
+  },
+  "onboarding-checklist.back": {
+    "message": "Назад"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Выберите язык"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Директория приложения"
+  },
   "project.creators.card.organization": {
     "message": "Организация"
   },

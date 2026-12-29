@@ -4802,6 +4802,24 @@
   "onboarding-checklist.title": {
     "message": "Erste Schritte"
   },
+  "onboarding-checklist.welcome": {
+    "message": "Willkommen"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Überspringen"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Weiter"
+  },
+  "onboarding-checklist.back": {
+    "message": "Zurück"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Sprache auswählen"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "App-Verzeichnis"
+  },
   "project.creators.card.organization": {
     "message": "Organisation"
   },

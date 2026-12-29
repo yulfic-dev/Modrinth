@@ -1864,5 +1864,26 @@
   },
   "search.filter.locked.server-environment.title": {
     "message": "Hanya mod bahagian pelanggan sahaja yang boleh ditambah pada pemasangan pelayan"
+  },
+  "onboarding-checklist.welcome": {
+    "message": "Selamat datang"
+  },
+  "onboarding-checklist.skip": {
+    "message": "Langkau"
+  },
+  "onboarding-checklist.continue": {
+    "message": "Teruskan"
+  },
+  "onboarding-checklist.back": {
+    "message": "Kembali"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Pilih bahasa anda"
+  },
+  "onboarding-checklist.title": {
+    "message": "Bermula"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "Direktori aplikasi"
   }
 }

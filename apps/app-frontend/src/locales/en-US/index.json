@@ -4790,14 +4790,23 @@
   "modal.modrinth-account-required.waiting-for-browser": {
     "message": "Waiting for browser confirmation..."
   },
-  "onboarding-checklist.create-instance": {
-    "message": "Create first instance"
+  "onboarding-checklist.welcome": {
+    "message": "Welcome"
   },
-  "onboarding-checklist.login-minecraft": {
-    "message": "Sign in to Minecraft"
+  "onboarding-checklist.skip": {
+    "message": "Skip"
   },
-  "onboarding-checklist.login-modrinth": {
-    "message": "Sign in to Modrinth"
+  "onboarding-checklist.continue": {
+    "message": "Continue"
+  },
+  "onboarding-checklist.back": {
+    "message": "Back"
+  },
+  "onboarding-checklist.select-language": {
+    "message": "Select your language"
+  },
+  "onboarding-checklist.app-directory": {
+    "message": "App directory"
   },
   "onboarding-checklist.title": {
     "message": "Getting started"
