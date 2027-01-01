@@ -1,0 +1,5 @@
+-- Ad-related settings removal (no-op migration)
+-- The columns 'hide_ads' and 'personalized_ads' are no longer used by the application.
+-- They remain in the database schema for backward compatibility but are ignored by the app code.
+-- SQLite's limited ALTER TABLE support makes dropping columns complex and risky.
+-- A future major version may recreate the settings table without these columns.

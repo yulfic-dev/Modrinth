@@ -128,21 +128,6 @@
   "app.action-bar.view-logs": {
     "message": "View logs"
   },
-  "app.ads-consent.accept": {
-    "message": "Accept all"
-  },
-  "app.ads-consent.body": {
-    "message": "Ads make Modrinth possible and fund creator payouts. Our partners may store or access cookies in the app to personalize ads and measure performance."
-  },
-  "app.ads-consent.manage": {
-    "message": "Manage preferences"
-  },
-  "app.ads-consent.reject": {
-    "message": "Reject all"
-  },
-  "app.ads-consent.title": {
-    "message": "Your privacy and how ads support Modrinth"
-  },
   "app.appearance-settings.compact-mode.description": {
     "message": "Display library instances in a compact row layout."
   },
@@ -1571,9 +1556,6 @@
   "app.nav.sign-in-to-modrinth-account": {
     "message": "Sign into Modrinth"
   },
-  "app.nav.upgrade-to-modrinth-plus": {
-    "message": "Upgrade to Modrinth+"
-  },
   "app.nav.view-profile": {
     "message": "View profile"
   },
@@ -2906,9 +2888,6 @@
   "app.settings.operating-system.macos": {
     "message": "macOS"
   },
-  "app.settings.privacy.ads-consent.intro": {
-    "message": "Ads make Modrinth possible and fund creator payouts. Our partners may store or access cookies in the app to personalize ads and measure performance. You can opt out or manage your preferences below."
-  },
   "app.settings.privacy.discord-rich-presence.description": {
     "message": "Show Modrinth App as your current activity on Discord. This does not affect Rich Presence added to instances by mods. Requires an app restart."
   },
@@ -3460,24 +3439,6 @@
   },
   "app.settings.troubleshooting.clear-cache.confirm.title": {
     "message": "Clear the app cache?"
-  },
-  "app.settings.troubleshooting.report-ad.copied": {
-    "message": "Copied"
-  },
-  "app.settings.troubleshooting.report-ad.copy": {
-    "message": "Copy ad details"
-  },
-  "app.settings.troubleshooting.report-ad.description": {
-    "message": "Seen an inappropriate or offensive ad? Copy its details while it's showing and send them to <support>Modrinth Support</support>. We'll review it and remove it."
-  },
-  "app.settings.troubleshooting.report-ad.no-ad.text": {
-    "message": "Wait for the ad to load, then try again."
-  },
-  "app.settings.troubleshooting.report-ad.no-ad.title": {
-    "message": "No ad found"
-  },
-  "app.settings.troubleshooting.report-ad.title": {
-    "message": "Report an ad"
   },
   "app.shared-instance-publish.preparing": {
     "message": "Preparing update…"

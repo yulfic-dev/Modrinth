@@ -128,21 +128,6 @@
   "app.action-bar.view-logs": {
     "message": "Protokolle anzeigen"
   },
-  "app.ads-consent.accept": {
-    "message": "Alle akzeptieren"
-  },
-  "app.ads-consent.body": {
-    "message": "Werbung ermöglicht Modrinth und finanziert die Auszahlungen an die Ersteller. Unsere Partner speichern möglicherweise Cookies in der App oder greifen auf diese zu, um Werbung zu personalisieren und die Leistung zu messen."
-  },
-  "app.ads-consent.manage": {
-    "message": "Einstellungen verwalten"
-  },
-  "app.ads-consent.reject": {
-    "message": "Alle ablehnen"
-  },
-  "app.ads-consent.title": {
-    "message": "Deine Privatsphäre und wie Werbung Modrinth unterstützt"
-  },
   "app.appearance-settings.compact-mode.description": {
     "message": "Bibliotheksinstanzen in einem kompakten Zeilenlayout anzeigen."
   },
@@ -1571,9 +1556,6 @@
   "app.nav.sign-in-to-modrinth-account": {
     "message": "Bei Modrinth anmelden"
   },
-  "app.nav.upgrade-to-modrinth-plus": {
-    "message": "Auf Modrinth+ upgraden"
-  },
   "app.nav.view-profile": {
     "message": "Profil anzeigen"
   },
@@ -2906,9 +2888,6 @@
   "app.settings.operating-system.macos": {
     "message": "macOS"
   },
-  "app.settings.privacy.ads-consent.intro": {
-    "message": "Werbung ermöglicht Modrinth und finanziert die Auszahlungen an die Ersteller. Unsere Partner speichern möglicherweise Cookies in der App oder greifen auf diese zu, um Werbung zu personalisieren und die Leistung zu messen. Du kannst dies unten deaktivieren oder deine Einstellungen verwalten."
-  },
   "app.settings.privacy.discord-rich-presence.description": {
     "message": "Zeige die Modrinth App als deine aktuelle Aktivität auf Discord an. Rich Presence, die von Mods zu Instanzen hinzugefügt wird, ist davon nicht betroffen. Erfordert einen Neustart der App."
   },
@@ -3460,24 +3439,6 @@
   },
   "app.settings.troubleshooting.clear-cache.confirm.title": {
     "message": "App-Cache leeren?"
-  },
-  "app.settings.troubleshooting.report-ad.copied": {
-    "message": "Kopiert"
-  },
-  "app.settings.troubleshooting.report-ad.copy": {
-    "message": "Details der Werbung kopieren"
-  },
-  "app.settings.troubleshooting.report-ad.description": {
-    "message": "Du hast eine unangemessene oder anstößige Werbung gesehen? Kopiere die Details, während sie angezeigt wird, und sende sie an den <support>Modrinth-Support</support>. Wir werden diese überprüfen und entfernen."
-  },
-  "app.settings.troubleshooting.report-ad.no-ad.text": {
-    "message": "Warte, bis die Werbung geladen ist, und versuche es dann erneut."
-  },
-  "app.settings.troubleshooting.report-ad.no-ad.title": {
-    "message": "Keine Werbung gefunden"
-  },
-  "app.settings.troubleshooting.report-ad.title": {
-    "message": "Werbung melden"
   },
   "app.shared-instance-publish.preparing": {
     "message": "Update wird vorbereitet…"

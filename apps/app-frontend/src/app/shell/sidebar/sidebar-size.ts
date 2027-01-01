@@ -6,8 +6,6 @@ export const SIDEBAR_WIDTH = 300
 export const LARGE_SIDEBAR_WIDTH = 336
 export const LARGE_SIDEBAR_MIN_WINDOW_WIDTH = 1136
 
-export type AdSize = 'small' | 'large'
-
 export const useSidebarSize = createSharedComposable((hasPlus?: MaybeRefOrGetter<boolean>) => {
 	const largeWindow = useMediaQuery(`(min-width: ${LARGE_SIDEBAR_MIN_WINDOW_WIDTH}px)`)
 	const large = computed(() => largeWindow.value && !toValue(hasPlus))
@@ -26,9 +24,5 @@ export const useSidebarSize = createSharedComposable((hasPlus?: MaybeRefOrGetter
 		animate(widthValue, target, { duration: 0.2, ease: 'easeInOut' })
 	})
 
-	const adSize = computed<AdSize>(() =>
-		large.value && animatedWidth.value >= LARGE_SIDEBAR_WIDTH ? 'large' : 'small',
-	)
-
-	return { width, animatedWidth, adSize }
+	return { width, animatedWidth }
 })

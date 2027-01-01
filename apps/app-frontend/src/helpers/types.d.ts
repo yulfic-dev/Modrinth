@@ -239,7 +239,6 @@ export type AppSettings = {
 	telemetry: boolean
 	discord_rpc: boolean
 	developer_mode: boolean
-	personalized_ads: boolean
 
 	extra_launch_args: string[]
 	custom_env_vars: [string, string][]

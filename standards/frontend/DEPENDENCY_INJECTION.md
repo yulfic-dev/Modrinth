@@ -59,7 +59,7 @@ Components in `packages/ui` can need capabilities that each frontend implements 
 | Notifications | `ref()` state and window control   | `useState()` for SSR hydration  |
 | File picker   | Native Tauri dialogs               | Browser file inputs             |
 | Tags          | Tauri commands                     | Nuxt server state               |
-| Page context  | Sidebar and advertisement hooks    | No sidebar and no advertisements |
+| Page context  | Sidebar hooks                      | No sidebar                      |
 
 ### Page Context
 

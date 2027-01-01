@@ -128,21 +128,6 @@
   "app.action-bar.view-logs": {
     "message": "Ver registos"
   },
-  "app.ads-consent.accept": {
-    "message": "Aceitar tudo"
-  },
-  "app.ads-consent.body": {
-    "message": "Os anúncios tornam o Modrinth possível e financiam os pagamentos aos criadores. Os nossos parceiros podem armazenar ou aceder a cookies na aplicação para personalizar anúncios e medir o desempenho."
-  },
-  "app.ads-consent.manage": {
-    "message": "Gerir preferências"
-  },
-  "app.ads-consent.reject": {
-    "message": "Rejeitar tudo"
-  },
-  "app.ads-consent.title": {
-    "message": "A sua privacidade e como os anúncios são financiados pela Modrinth"
-  },
   "app.appearance-settings.compact-mode.description": {
     "message": "Exibir instâncias da biblioteca numa disposição de linhas compacta."
   },
@@ -1388,9 +1373,6 @@
   "app.nav.sign-in-to-modrinth-account": {
     "message": "Inicie sessão no Modrinth"
   },
-  "app.nav.upgrade-to-modrinth-plus": {
-    "message": "Atualizar para o Modrinth+"
-  },
   "app.navigation.home": {
     "message": "Página inicial"
   },
@@ -1519,9 +1501,6 @@
   },
   "app.settings.operating-system.macos": {
     "message": "macOS"
-  },
-  "app.settings.privacy.ads-consent.intro": {
-    "message": "Os anúncios tornam o Modrinth possível e financiam os pagamentos aos criadores. Os nossos parceiros podem armazenar ou aceder a cookies na aplicação para personalizar anúncios e medir o desempenho."
   },
   "app.settings.privacy.discord-rich-presence.description": {
     "message": "Mostrar a aplicação Modrinth como a sua atividade atual no Discord. Isto não afeta o Rich Presence adicionado às instâncias pelos mods. É necessário reiniciar a aplicação."
@@ -1774,15 +1753,6 @@
   },
   "app.settings.troubleshooting.clear-cache.confirm.title": {
     "message": "Limpar a cache da aplicação?"
-  },
-  "app.settings.troubleshooting.report-ad.copy": {
-    "message": "Copiar detalhes do anúncio"
-  },
-  "app.settings.troubleshooting.report-ad.description": {
-    "message": "Viu um anúncio inadequado ou ofensivo? Copie os detalhes enquanto o anúncio estiver a ser exibido e envie-os para <support>Apoio ao Cliente da Modrinth</support>. Iremos analisá-lo e removê-lo."
-  },
-  "app.settings.troubleshooting.report-ad.title": {
-    "message": "Denunciar um anúncio"
   },
   "app.sidebar.playing-as": {
     "message": "Jogar na pele de"

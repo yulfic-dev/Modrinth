@@ -391,19 +391,21 @@ onBeforeUnmount(flushQuickInstanceCount)
 		<h2 class="m-0 text-xl font-semibold text-contrast">
 			{{ formatMessage(messages.playPageTitle) }}
 		</h2>
-		<div class="mt-4 flex items-center justify-between gap-4">
-			<div>
-				<h3 class="m-0 text-lg font-semibold text-contrast">
-					{{ formatMessage(messages.showJumpInTitle) }}
-				</h3>
-				<p class="m-0 mt-1">{{ formatMessage(messages.showJumpInDescription) }}</p>
+		<div class="mt-4 flex flex-col gap-6">
+			<div class="flex items-center justify-between gap-4">
+				<div>
+					<h3 class="m-0 text-lg font-semibold text-contrast">
+						{{ formatMessage(messages.showJumpInTitle) }}
+					</h3>
+					<p class="m-0 mt-1">{{ formatMessage(messages.showJumpInDescription) }}</p>
+				</div>
+				<Toggle
+					id="show-jump-in-section"
+					:model-value="settings.show_jump_in"
+					:aria-label="formatMessage(messages.showJumpInTitle)"
+					@update:model-value="updateSetting('show_jump_in', $event)"
+				/>
 			</div>
-			<Toggle
-				id="show-jump-in-section"
-				:model-value="settings.show_jump_in"
-				:aria-label="formatMessage(messages.showJumpInTitle)"
-				@update:model-value="updateSetting('show_jump_in', $event)"
-			/>
 		</div>
 	</section>
 </template>

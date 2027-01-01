@@ -128,21 +128,6 @@
   "app.action-bar.view-logs": {
     "message": "Zobrazit logy"
   },
-  "app.ads-consent.accept": {
-    "message": "Přijmout vše"
-  },
-  "app.ads-consent.body": {
-    "message": "Reklamy umožňují Modrint a vyplatí finanční prostředky partnerům. Naši partneři mohou ukládat nebo přistupovat k cookies v aplikaci, aby přizpůsobili reklamy a změřili výkon."
-  },
-  "app.ads-consent.manage": {
-    "message": "Spravovat preference"
-  },
-  "app.ads-consent.reject": {
-    "message": "Odmítnout vše"
-  },
-  "app.ads-consent.title": {
-    "message": "Vaše soukromí a způsob, jakým reklamy podporují Modrinth"
-  },
   "app.appearance-settings.compact-mode.description": {
     "message": "Zobrazit instanční knihovny v kompaktních řádcích."
   },
@@ -1466,9 +1451,6 @@
   "app.nav.sign-in-to-modrinth-account": {
     "message": "Přihlásit se do Modrinth"
   },
-  "app.nav.upgrade-to-modrinth-plus": {
-    "message": "Upgradovat na Modrinth+"
-  },
   "app.nav.view-profile": {
     "message": "Zobrazit profil"
   },
@@ -2791,9 +2773,6 @@
   },
   "app.settings.operating-system.macos": {
     "message": "macOS"
-  },
-  "app.settings.privacy.ads-consent.intro": {
-    "message": "Reklamy umožňují provoz Modrinthu a vyplácí tvůrce. Naši partneři mohou ukládat či přistupovat k vašim cookies z důvodu personalizace reklam a měření výkonu. Můžete se odhlásit či upravit svoje preference níže."
   },
   "app.settings.privacy.discord-rich-presence.description": {
     "message": "Zobrazit Modrinth aplikaci jako vaši aktuální aktivitu na Discordu. Nemá vliv na Rich Presence přidaný módy. Vyžaduje restart aplikace."

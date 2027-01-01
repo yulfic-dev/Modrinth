@@ -128,21 +128,6 @@
   "app.action-bar.view-logs": {
     "message": "Naplók megtekintése"
   },
-  "app.ads-consent.accept": {
-    "message": "Összes elfogadása"
-  },
-  "app.ads-consent.body": {
-    "message": "A hirdetések teszik lehetővé a Modrinth működését, és biztosítják a tartalomkészítők juttatásait. Partnereink sütiket tárolhatnak vagy érhetnek el az alkalmazásban a hirdetések személyre szabása és a teljesítmény mérése céljából."
-  },
-  "app.ads-consent.manage": {
-    "message": "Beállítások kezelése"
-  },
-  "app.ads-consent.reject": {
-    "message": "Összes elutasítása"
-  },
-  "app.ads-consent.title": {
-    "message": "Adataid védelme és a hirdetések szerepe a Modrinth működésében"
-  },
   "app.appearance-settings.compact-mode.description": {
     "message": "A könyvtári példányok megjelenítése egy összetett, soros elrendezésben."
   },
@@ -1429,9 +1414,6 @@
   },
   "app.nav.sign-in-to-modrinth-account": {
     "message": "Bejelentkezés a Modrinthba"
-  },
-  "app.nav.upgrade-to-modrinth-plus": {
-    "message": "Frissíts a Modrinth+-ra"
   },
   "app.nav.view-profile": {
     "message": "Profil megtekintése"
@@ -2738,9 +2720,6 @@
   "app.settings.operating-system.macos": {
     "message": "macOS"
   },
-  "app.settings.privacy.ads-consent.intro": {
-    "message": "A hirdetések teszik lehetővé a Modrinth működését, és biztosítják a tartalomkészítők juttatásait. Partnereink sütiket tárolhatnak vagy érhetnek el az alkalmazásban a hirdetések személyre szabása és a teljesítmény mérése céljából. Alább leiratkozhatsz erről, illetve beállíthatod a preferenciáidat."
-  },
   "app.settings.privacy.discord-rich-presence.description": {
     "message": "A Modrinth App megjelenítése aktuális tevékenységként a Discordon. Ez nem érinti a modok által a példányokhoz hozzáadott Rich Presence-t. Az alkalmazás újraindítását igényli."
   },
@@ -3157,24 +3136,6 @@
   },
   "app.settings.troubleshooting.clear-cache.confirm.title": {
     "message": "Törlöd az alkalmazás gyorsítótárát?"
-  },
-  "app.settings.troubleshooting.report-ad.copied": {
-    "message": "Másolva"
-  },
-  "app.settings.troubleshooting.report-ad.copy": {
-    "message": "Hírdetési részletek másolása"
-  },
-  "app.settings.troubleshooting.report-ad.description": {
-    "message": "Nem megfelelő vagy sértő hirdetést láttál? Másold ki az adatait, amíg megjelenik, majd küldd el a <support>Modrinth ügyfélszolgálatának</support>. Ellenőrizzük, és eltávolítjuk."
-  },
-  "app.settings.troubleshooting.report-ad.no-ad.text": {
-    "message": "Várd meg amíg a hirdetés betölt, és próbáld újra."
-  },
-  "app.settings.troubleshooting.report-ad.no-ad.title": {
-    "message": "Nem találtunk hirdetést"
-  },
-  "app.settings.troubleshooting.report-ad.title": {
-    "message": "Hirdetés jelentése"
   },
   "app.shared-instance-publish.preparing": {
     "message": "Frissítés előkészítése…"

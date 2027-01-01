@@ -128,21 +128,6 @@
   "app.action-bar.view-logs": {
     "message": "צפה בלוגים"
   },
-  "app.ads-consent.accept": {
-    "message": "קבל הכל"
-  },
-  "app.ads-consent.body": {
-    "message": "פרסומות מאפשרות את הפעילות של Modrinth ואת הון התשלום ליוצרים. ייתכן כי השותפים שלנו ישמרו או יגשו לעוגיות באפליקציה על מנת להגיש פרסומות אישיות ולמדוד ביצועים."
-  },
-  "app.ads-consent.manage": {
-    "message": "ניהול העדפות"
-  },
-  "app.ads-consent.reject": {
-    "message": "דחה הכל"
-  },
-  "app.ads-consent.title": {
-    "message": "הפרטיות שלך ואיך פרסומות תומכות בModrinth"
-  },
   "app.appearance-settings.compact-mode.description": {
     "message": "הצג התקנות בפריסת שורות קומפקטית."
   },
@@ -1427,9 +1412,6 @@
   "app.nav.sign-in-to-modrinth-account": {
     "message": "התחבר לModrinth"
   },
-  "app.nav.upgrade-to-modrinth-plus": {
-    "message": "שדרג לModrinth+"
-  },
   "app.nav.view-profile": {
     "message": "ראה פרופיל"
   },
@@ -1985,9 +1967,6 @@
   "app.settings.operating-system.macos": {
     "message": "macOS"
   },
-  "app.settings.privacy.ads-consent.intro": {
-    "message": "פרסומות מאפשרות את Modrinth ומממנות תשלומים ליוצרים. השותפים שלנו עשויים לאחסן או לגשת לקובצי Cookie באפליקציה כדי להתאים אישית מודעות ולמדוד ביצועים. באפשרותך לבטל את הסכמתך או לנהל את ההעדפות שלך למטה."
-  },
   "app.settings.privacy.telemetry.description": {
     "message": "Modrinth אוספת נתוני ניתוח ושימוש, כגון אילו תכונות נעשה בהן שימוש, כדי לעזור לנו לשפר את האפליקציה. נתונים אלה אינם מקושרים לשם, לדוא\"ל או לחשבון Modrinth שלך. על ידי השבתת אפשרות זו, אתה מבטל את הסכמתך והנתונים שלך לא ייאספו עוד."
   },
@@ -2101,12 +2080,6 @@
   },
   "app.settings.tabs.window": {
     "message": "חלון"
-  },
-  "app.settings.troubleshooting.report-ad.copied": {
-    "message": "מועתק"
-  },
-  "app.settings.troubleshooting.report-ad.description": {
-    "message": "ראיתם מודעה לא הולמת או פוגענית? העתיקו את הפרטים שלה בזמן שהיא מוצגת ושלחו אותם ל-<support>תמיכה של Modrinth</support>. נבדוק אותה ונסיר אותה."
   },
   "app.shared-instance.lock-notice.reason": {
     "message": "סיבה"

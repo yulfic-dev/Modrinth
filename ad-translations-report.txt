@@ -1,0 +1,950 @@
+﻿================================================================================
+ADVERTISING-RELATED TRANSLATION KEYS EXTRACTION REPORT
+Generated: 2027-01-01 18:58:33
+================================================================================
+
+SUMMARY STATISTICS
+--------------------------------------------------------------------------------
+Total locales analyzed: 33
+Total unique ad-related keys: 20
+
+Keys found:
+  - app.ads-consent.accept
+  - app.ads-consent.body
+  - app.ads-consent.manage
+  - app.ads-consent.reject
+  - app.ads-consent.title
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+
+TRANSLATION COVERAGE BY LOCALE
+--------------------------------------------------------------------------------
+
+ru-RU - 20 / 20 keys (100%) [COMPLETE]
+nl-NL - 13 / 20 keys (65%) [PARTIAL]
+pl-PL - 13 / 20 keys (65%) [PARTIAL]
+hu-HU - 13 / 20 keys (65%) [PARTIAL]
+ja-JP - 13 / 20 keys (65%) [PARTIAL]
+ko-KR - 13 / 20 keys (65%) [PARTIAL]
+zh-CN - 13 / 20 keys (65%) [PARTIAL]
+zh-TW - 13 / 20 keys (65%) [PARTIAL]
+uk-UA - 13 / 20 keys (65%) [PARTIAL]
+pt-BR - 13 / 20 keys (65%) [PARTIAL]
+sv-SE - 13 / 20 keys (65%) [PARTIAL]
+es-419 - 13 / 20 keys (65%) [PARTIAL]
+es-ES - 13 / 20 keys (65%) [PARTIAL]
+ar-SA - 13 / 20 keys (65%) [PARTIAL]
+de-CH - 13 / 20 keys (65%) [PARTIAL]
+de-DE - 13 / 20 keys (65%) [PARTIAL]
+en-US - 13 / 20 keys (65%) [PARTIAL]
+fr-FR - 13 / 20 keys (65%) [PARTIAL]
+it-IT - 12 / 20 keys (60%) [PARTIAL]
+pt-PT - 10 / 20 keys (50%) [PARTIAL]
+tr-TR - 9 / 20 keys (45%) [PARTIAL]
+he-IL - 9 / 20 keys (45%) [PARTIAL]
+vi-VN - 7 / 20 keys (35%) [PARTIAL]
+cs-CZ - 7 / 20 keys (35%) [PARTIAL]
+fi-FI - 5 / 20 keys (25%) [PARTIAL]
+da-DK - 5 / 20 keys (25%) [PARTIAL]
+fil-PH - 5 / 20 keys (25%) [PARTIAL]
+ro-RO - 5 / 20 keys (25%) [PARTIAL]
+th-TH - 5 / 20 keys (25%) [PARTIAL]
+no-NO - 5 / 20 keys (25%) [PARTIAL]
+sr-CS - 5 / 20 keys (25%) [PARTIAL]
+id-ID - 4 / 20 keys (20%) [PARTIAL]
+ms-MY - 0 / 20 keys (0%) [EMPTY]
+
+
+DETAILED TRANSLATIONS BY KEY
+--------------------------------------------------------------------------------
+
+
+KEY - app.ads-consent.accept
+================================================================================
+[ar-SA] قبول الكل
+[cs-CZ] Přijmout vše
+[da-DK] Accepter alle
+[de-CH] Alle akzeptieren
+[de-DE] Alle akzeptieren
+[en-US] Accept all
+[es-419] Aceptar todas
+[es-ES] Aceptar todo
+[fi-FI] Hyväksy kaikki
+[fil-PH] Tanggapin lahat
+[fr-FR] Tout accepter
+[he-IL] קבל הכל
+[hu-HU] Összes elfogadása
+[id-ID] Terima semua
+[it-IT] Accetta tutto
+[ja-JP] すべて受け入れる
+[ko-KR] 모두 수락
+[nl-NL] Alles accepteren
+[no-NO] Godta alt
+[pl-PL] Zaakceptuj wszystko
+[pt-BR] Aceitar tudo
+[pt-PT] Aceitar tudo
+[ro-RO] Acceptă tot
+[ru-RU] Принять всё
+[sr-CS] Prihvati sve
+[sv-SE] Godkänn alla
+[th-TH] ยอมรับทั้งหมด
+[tr-TR] Tümünü kabul et
+[uk-UA] Прийняти всі
+[vi-VN] Chấp nhận tất cả
+[zh-CN] 全部接受
+[zh-TW] 全部接受
+
+Coverage - 32 / 33 locales
+Missing in - ms-MY
+
+
+KEY - app.ads-consent.body
+================================================================================
+[ar-SA] تُتيح الإعلانات استمرارية Modrinth وتُمول مدفوعات المنشئين. قد يقوم شركاؤنا بتخزين أو الوصول إلى ملفات تعريف الارتباط (cookies) في التطبيق لتخصيص الإعلانات وقياس الأداء.
+[cs-CZ] Reklamy umožňují Modrint a vyplatí finanční prostředky partnerům. Naši partneři mohou ukládat nebo přistupovat k cookies v aplikaci, aby přizpůsobili reklamy a změřili výkon.
+[da-DK] Reklamer gør Modrinth muligt og finansiere skaber udbetalinger. Vores partnere må gemme og tilgå cookies i appen for at personliggøre reklamer og måle effektivitet.
+[de-CH] Werbung ermöglicht Modrinth und finanziert die Auszahlungen an die Ersteller. Unsere Partner speichern möglicherweise Cookies in der App oder greifen auf diese zu, um Werbung zu personalisieren und die Leistung zu messen.
+[de-DE] Werbung ermöglicht Modrinth und finanziert die Auszahlungen an die Ersteller. Unsere Partner speichern möglicherweise Cookies in der App oder greifen auf diese zu, um Werbung zu personalisieren und die Leistung zu messen.
+[en-US] Ads make Modrinth possible and fund creator payouts. Our partners may store or access cookies in the app to personalize ads and measure performance.
+[es-419] Los anuncios hacen posible a Modrinth y financian los pagos a los creadores. Nuestros socios pueden guardar o acceder a cookies en la aplicación para personalizar anuncios y medir su rendimiento.
+[es-ES] Los anuncios hacen que Modrinth sea posible y financian los pagos a los creadores. Nuestros socios pueden almacenar o acceder a cookies en la aplicación para personalizar los anuncios y medir el rendimiento.
+[fi-FI] Mainokset mahdollistavat Modrinthin toiminnan ja rahoittavat tekijöiden osuuksia. Meidän kumppanimme saattavat tallentaa tai hyödyntää ohjelman evästeitä henkilökohtaistaakseen mainoksia ja mitatakseen tuloksia.
+[fil-PH] Ginagawang posible ng mga advertisement ang Modrinth at pinopondohan nito ang mga bayad sa mga creator. Maaaring mag-imbak o mag-access ng cookies ang aming mga partner sa app upang i-personalize ang mga advertisement at sukatin ang pagsasagawa.
+[fr-FR] Les publicités rendent Modrinth possible et rémunèrent les créateurs. Nos partenaires peuvent stocker des cookies ou y accéder au sein de l'application afin de personnaliser les publicités et de mesurer les performances.
+[he-IL] פרסומות מאפשרות את הפעילות של Modrinth ואת הון התשלום ליוצרים. ייתכן כי השותפים שלנו ישמרו או יגשו לעוגיות באפליקציה על מנת להגיש פרסומות אישיות ולמדוד ביצועים.
+[hu-HU] A hirdetések teszik lehetővé a Modrinth működését, és biztosítják a tartalomkészítők juttatásait. Partnereink sütiket tárolhatnak vagy érhetnek el az alkalmazásban a hirdetések személyre szabása és a teljesítmény mérése céljából.
+[it-IT] Le pubblicità sostengono Modrinth e finanziano i creatori. I nostri partner potrebbero memorizzare o accedere ai cookie per personalizzare gli annunci e misurarne le prestazioni.
+[ja-JP] Modrinthは広告収益によって運営され、クリエイターへの報酬もその収益から支払われています。当社のパートナーは、広告のパーソナライズや効果測定のために、アプリ内でCookieを保存・利用する場合があります。
+[ko-KR] 광고는 Modrinth가 운영될 수 있도록 하며, 크리에이터에게 지급되는 보상을 지원합니다. 저희의 파트너는 개인에 맞는 광고를 제공하고 성과를 측정하기 위해 쿠키를 저장하거나 접근할 수 있습니다.
+[nl-NL] Advertenties maken Modrinth mogelijk en financieren de uitbetalingen aan makers. Onze partners kunnen cookies in de app opslaan of gebruiken om advertenties te personaliseren en de prestaties te meten.
+[no-NO] Annonser gjør Modrinth mulig og finansierer betalinger til skapere. Partnerne våre kan lagre eller få tilgang til informasjonskapsler i appen for å tilpasse annonser og måle ytelse.
+[pl-PL] Reklamy pozwalają na istnienie Modrinth oraz fundują wypłaty twórców. Nasi partnerzy mogą zachować lub uzyskać dostęp ciasteczek w aplikacji, żeby spersonalizować reklamy i zmierzyć wydajność.
+[pt-BR] Anúncios tornam o Modrinth possível e financiam pagamentos para criadores. Nossos parceiros talvez armazenem ou acessem os “cookies” no aplicativo para personalizar anúncios e medir desempenho.
+[pt-PT] Os anúncios tornam o Modrinth possível e financiam os pagamentos aos criadores. Os nossos parceiros podem armazenar ou aceder a cookies na aplicação para personalizar anúncios e medir o desempenho.
+[ro-RO] Anunțurile fac posibil Modrinth și finanțează plățile creatorilor. Partenerii noștri pot stoca sau accesa cookie-uri în aplicație pentru a personaliza reclamele și a măsura performanța.
+[ru-RU] Реклама обеспечивает работу Modrinth и выплаты авторам. Для персонализации и анализа рекламы наши партнёры могут использовать куки.
+[sr-CS] Reklame omogućavaju da Modrinth radi i finansiraju isplate kreatorima. Naši partneri mogu da čuvaju i koriste kolačiće u aplikaciji da bi personalizovali reklame i merili performanse.
+[sv-SE] Annonser gör Modrinth möjligt och finansierar utbetalningar till skapare. Våra partner kan lagra eller komma åt kakor i appen för att rikta annonser och mäta statistik.
+[th-TH] โฆษณาทำให้ Modrinth ดำเนินต่อไปได้และเป็นแหล่งเงินทุนสำหรับการจ่ายเงินให้ครีเอเตอร์ พาร์ทเนอร์ของเราอาจจัดเก็บหรือเข้าถึงคุกกี้ในแอปเพื่อปรับแต่งโฆษณาให้เหมาะกับแต่ละบุคคลและวัดประสิทธิภาพ.
+[tr-TR] Reklamlar, Modrinth'i mümkün kılıyor ve içerik üreticilerine yapılan ödemeleri finanse ediyor. Partnerlerimiz, reklamları kişiselleştirmek ve performansı ölçmek amacıyla uygulama içinde çerez depolayabilir veya bunlara erişebilir.
+[uk-UA] Реклама підтримує існування Modrinth і фінансує виплати творцям. Наші партнери можуть зберігати й отримувати доступ до cookie в застосунку, щоб персоналізувати рекламу та збирати метрики.
+[vi-VN] Quảng cáo giúp Modrinth duy trì hoạt động và chi trả cho nhà sáng tạo. Các đối tác của chúng tôi có thể lưu trữ hoặc truy cập cookie trong ứng dụng để cá nhân hóa quảng cáo và đo lường hiệu quả.
+[zh-CN] ​广告维持着 Modrinth 的持续运营，并为创作者收益提供资金支持。我们的合作伙伴可能会在应用中存储或读取 Cookie，以提供个性化广告并评估广告效果。
+[zh-TW] 廣告使 Modrinth 得以營運，並為創作者提供收益。我們的合作夥伴可能會在應用程式中儲存或存取 Cookie，以實現個人化廣告並衡量廣告成效。
+
+Coverage - 31 / 33 locales
+Missing in - id-ID, ms-MY
+
+
+KEY - app.ads-consent.manage
+================================================================================
+[ar-SA] إدارة التفضيلات
+[cs-CZ] Spravovat preference
+[da-DK] Administrer præferencer
+[de-CH] Einstellungen verwalten
+[de-DE] Einstellungen verwalten
+[en-US] Manage preferences
+[es-419] Gestionar preferencias
+[es-ES] Gestionar preferencias
+[fi-FI] Muuta asetuksia
+[fil-PH] Pamahalaan ang mga kagustuhan
+[fr-FR] Gérer les préférences
+[he-IL] ניהול העדפות
+[hu-HU] Beállítások kezelése
+[id-ID] Kelola preferensi
+[it-IT] Gestisci i consensi
+[ja-JP] 設定の管理
+[ko-KR] 환경설정 관리
+[nl-NL] Voorkeuren beheren
+[no-NO] Administrer preferanser
+[pl-PL] Zarządzaj preferencjami
+[pt-BR] Gerenciar preferências
+[pt-PT] Gerir preferências
+[ro-RO] Gestionează preferințele
+[ru-RU] Настроить
+[sr-CS] Upravljaj podešavanjima
+[sv-SE] Hantera inställningar
+[th-TH] จัดการการตั้งค่า
+[tr-TR] Tercihleri yönet
+[uk-UA] Налаштувати
+[vi-VN] Quản lý tùy chọn
+[zh-CN] 管理偏好设置
+[zh-TW] 管理偏好設定
+
+Coverage - 32 / 33 locales
+Missing in - ms-MY
+
+
+KEY - app.ads-consent.reject
+================================================================================
+[ar-SA] رفض الكل
+[cs-CZ] Odmítnout vše
+[da-DK] Afvis alle
+[de-CH] Alle ablehnen
+[de-DE] Alle ablehnen
+[en-US] Reject all
+[es-419] Rechazar todas
+[es-ES] Rechazar todo
+[fi-FI] Hylkää kaikki
+[fil-PH] Tanggihan lahat
+[fr-FR] Tout refuser
+[he-IL] דחה הכל
+[hu-HU] Összes elutasítása
+[id-ID] Tolak semua
+[it-IT] Rifiuta tutto
+[ja-JP] すべて拒否する
+[ko-KR] 모두 거절
+[nl-NL] Alles afwijzen
+[no-NO] Avslå alle
+[pl-PL] Odrzuć wszystkie
+[pt-BR] Rejeitar tudo
+[pt-PT] Rejeitar tudo
+[ro-RO] Refuză tot
+[ru-RU] Отклонить всё
+[sr-CS] Odbij sve
+[sv-SE] Avvisa alla
+[th-TH] ปฏิเสธทั้งหมด
+[tr-TR] Tümünü reddet
+[uk-UA] Відхилити всі
+[vi-VN] Từ chối tất cả
+[zh-CN] 全部拒绝
+[zh-TW] 全部拒絕
+
+Coverage - 32 / 33 locales
+Missing in - ms-MY
+
+
+KEY - app.ads-consent.title
+================================================================================
+[ar-SA] خصوصيتك وكيف تساهم الإعلانات في دعم Modrinth
+[cs-CZ] Vaše soukromí a způsob, jakým reklamy podporují Modrinth
+[da-DK] Dit privatliv og hvordan reklamer hjælper Modrinth
+[de-CH] Deine Privatsphäre und wie Werbung Modrinth unterstützt
+[de-DE] Deine Privatsphäre und wie Werbung Modrinth unterstützt
+[en-US] Your privacy and how ads support Modrinth
+[es-419] Tu privacidad y cómo los anuncios apoyan a Modrinth
+[es-ES] Tu privacidad y cómo los anuncios apoyan a Modrinth
+[fi-FI] Yksityisyytesi, ja miten mainokset tukevat Modrinthia
+[fil-PH] Iyong pagkapribado at kung paano sinusuportahan ng mga ad ang Modrinth
+
+[fr-FR] Votre vie privée et comment les publicités soutiennent Modrinth
+[he-IL] הפרטיות שלך ואיך פרסומות תומכות בModrinth
+[hu-HU] Adataid védelme és a hirdetések szerepe a Modrinth működésében
+[id-ID] Privasi Anda dan bagaimana iklan mendukung Modrinth
+[it-IT] Privacy e pubblicità su Modrinth
+[ja-JP] プライバシーと広告がModrinthを支える仕組み
+[ko-KR] 개인정보 및 광고가 Modrinth를 지원하는 방식
+[nl-NL] Je privacy en hoe advertenties Modrinth ondersteunen
+[no-NO] Ditt personvern og hvordan annonser støtter Modrinth
+[pl-PL] Twoja prywatność i jak reklamy wspierają Modrinth
+[pt-BR] Sua privacidade e como anúncios apoiam o Modrinth
+[pt-PT] A sua privacidade e como os anúncios são financiados pela Modrinth
+[ro-RO] Confidențialitatea ta și modul în care anunțurile susțin Modrinth
+[ru-RU] Конфиденциальность и реклама на Modrinth
+[sr-CS] Tvoja bezbednost i kako reklame pomažu Modrinth-u
+[sv-SE] Din integritet och hur annonser stödjer Modrinth
+[th-TH] ความเป็นส่วนตัวของคุณและวิธีที่โฆษณาช่วยสนับสนุน Modrinth
+[tr-TR] Sizin mahremiyetiniz ve reklamlar Modrinth'i nasıl destekler
+[uk-UA] Ваша приватність і як реклама підтримує Modrinth
+[vi-VN] Quyền riêng tư của bạn và cách quảng cáo hỗ trợ Modrinth
+[zh-CN] 您的隐私以及广告如何支持 Modrinth
+[zh-TW] 關於你的隱私，以及廣告如何幫助 Modrinth
+
+Coverage - 32 / 33 locales
+Missing in - ms-MY
+
+
+KEY - app.features-settings.hide-ads.description
+================================================================================
+[ru-RU] Скрыть рекламный блок в боковой панели. Обратите внимание, что большая часть дохода с рекламы идёт создателям контента.
+
+Coverage - 1 / 33 locales
+Missing in - ar-SA, cs-CZ, da-DK, de-CH, de-DE, en-US, es-419, es-ES, fi-FI, fil-PH, fr-FR, he-IL, hu-HU, id-ID, it-IT, ja-JP, ko-KR, ms-MY, nl-NL, no-NO, pl-PL, pt-BR, pt-PT, ro-RO, sr-CS, sv-SE, th-TH, tr-TR, uk-UA, vi-VN, zh-CN, zh-TW
+
+
+KEY - app.features-settings.hide-ads.title
+================================================================================
+[ru-RU] Скрыть рекламу
+
+Coverage - 1 / 33 locales
+Missing in - ar-SA, cs-CZ, da-DK, de-CH, de-DE, en-US, es-419, es-ES, fi-FI, fil-PH, fr-FR, he-IL, hu-HU, id-ID, it-IT, ja-JP, ko-KR, ms-MY, nl-NL, no-NO, pl-PL, pt-BR, pt-PT, ro-RO, sr-CS, sv-SE, th-TH, tr-TR, uk-UA, vi-VN, zh-CN, zh-TW
+
+
+KEY - app.nav.upgrade-to-modrinth-plus
+================================================================================
+[ar-SA] الترقية إلى Modrinth+
+[cs-CZ] Upgradovat na Modrinth+
+[de-CH] Auf Modrinth+ upgraden
+[de-DE] Auf Modrinth+ upgraden
+[en-US] Upgrade to Modrinth+
+[es-419] Mejorar a Modrinth+
+[es-ES] Actualizar a Modrinth+
+[fr-FR] Passer à Modrinth+
+[he-IL] שדרג לModrinth+
+[hu-HU] Frissíts a Modrinth+-ra
+[it-IT] Abbonati a Modrinth+
+[ja-JP] Modrinth+にアップグレード
+[ko-KR] Modrinth+ 로 업그레이드
+[nl-NL] Upgrade naar Modrinth+
+[pl-PL] Ulepsz do Modrinth+
+[pt-BR] Assinar o Modrinth+
+[pt-PT] Atualizar para o Modrinth+
+[ru-RU] Перейти на Modrinth+
+[sv-SE] Uppgradera till Modrinth+
+[tr-TR] Modrinth+'a yükselt
+[uk-UA] Покращитися до Modrinth+
+[vi-VN] Nâng cấp lên Modrinth+
+[zh-CN] 升级至Modrinth+
+[zh-TW] 升級至 Modrinth+
+
+Coverage - 24 / 33 locales
+Missing in - da-DK, fi-FI, fil-PH, id-ID, ms-MY, no-NO, ro-RO, sr-CS, th-TH
+
+
+KEY - app.settings.privacy.ads-consent.intro
+================================================================================
+[ar-SA] الإعلانات تجعل Modrinth ممكناً وتمول مدفوعات المنشئين. قد يقوم شركاؤنا بتخزين أو الوصول إلى ملفات تعريف الارتباط (cookies) في التطبيق لتخصيص الإعلانات وقياس الأداء. يمكنك إلغاء الاشتراك أو إدارة تفضيلاتك أدناه.
+[cs-CZ] Reklamy umožňují provoz Modrinthu a vyplácí tvůrce. Naši partneři mohou ukládat či přistupovat k vašim cookies z důvodu personalizace reklam a měření výkonu. Můžete se odhlásit či upravit svoje preference níže.
+[de-CH] Werbung ermöglicht Modrinth und finanziert die Auszahlungen an die Ersteller. Unsere Partner speichern möglicherweise Cookies in der App oder greifen auf diese zu, um Werbung zu personalisieren und die Leistung zu messen. Du kannst dies unten deaktivieren oder deine Einstellungen verwalten.
+[de-DE] Werbung ermöglicht Modrinth und finanziert die Auszahlungen an die Ersteller. Unsere Partner speichern möglicherweise Cookies in der App oder greifen auf diese zu, um Werbung zu personalisieren und die Leistung zu messen. Du kannst dies unten deaktivieren oder deine Einstellungen verwalten.
+[en-US] Ads make Modrinth possible and fund creator payouts. Our partners may store or access cookies in the app to personalize ads and measure performance. You can opt out or manage your preferences below.
+[es-419] Los anuncios hacen posible a Modrinth y financian los pagos a los creadores. Nuestros socios pueden guardar o acceder a cookies en la aplicación para personalizar anuncios y medir su rendimiento. Puedes rechazar esto o administrar tus preferencias abajo.
+[es-ES] Los anuncios hacen Modrinth posible y financian los pagos a los creadores. Nuestros socios pueden almacenar o acceder a cookies en la aplicación para personalizar los anuncios y medir el rendimiento. Puedes desactivar esta opción o modificar tus preferencias a continuación.
+[fr-FR] Les publicités rendent Modrinth possible et financent les rémunérations des créateurs. Nos partenaires peuvent stocker des cookies ou y accéder au sein de l'application afin de personnaliser les publicités et de mesurer les performances. Vous pouvez refuser ou gérer vos préférences ci-dessous.
+[he-IL] פרסומות מאפשרות את Modrinth ומממנות תשלומים ליוצרים. השותפים שלנו עשויים לאחסן או לגשת לקובצי Cookie באפליקציה כדי להתאים אישית מודעות ולמדוד ביצועים. באפשרותך לבטל את הסכמתך או לנהל את ההעדפות שלך למטה.
+[hu-HU] A hirdetések teszik lehetővé a Modrinth működését, és biztosítják a tartalomkészítők juttatásait. Partnereink sütiket tárolhatnak vagy érhetnek el az alkalmazásban a hirdetések személyre szabása és a teljesítmény mérése céljából. Alább leiratkozhatsz erről, illetve beállíthatod a preferenciáidat.
+[it-IT] Le pubblicità sostengono Modrinth e finanziano i creatori. I nostri partner potrebbero memorizzare o accedere ai cookie per personalizzare gli annunci e misurarne le prestazioni. Puoi negare il consenso o gestire le tue preferenze qui sotto.
+[ja-JP] Modrinthは広告収益によって運営され、クリエイターへの報酬もその収益から支払われています。当社のパートナーは、広告のパーソナライズや効果測定のために、アプリ内でCookieを保存・利用する場合があります。この機能は下のボタンから個別に拒否や許可または変更することができます。
+[ko-KR] 광고는 Modrinth가 운영될 수 있도록 하며, 크리에이터에게 지급되는 보상을 지원합니다. 우리의 파트너는 앱에서 광고를 개인 맞춤으로 제공하고 성과를 측정하기 위해 쿠키를 저장하거나 접근할 수 있습니다. 아래에서 거부하거나 환경 설정을 관리할 수 있습니다.
+[nl-NL] Advertenties maken Modrinth mogelijk en financieren de uitbetalingen aan makers. Onze partners kunnen cookies in de app opslaan of gebruiken om advertenties te personaliseren en de prestaties te meten. Je kunt je hieronder afmelden of je voorkeuren beheren.
+[pl-PL] Reklamy pozwalają na dalsze działanie Modrinth i finansują dochody dla twórców. Nasi partnerzy mogą gromadzić albo uzyskiwać dostęp do plików cookies w celu personalizacji reklam i mierzenia skuteczności.
+[pt-BR] Anúncios tornam o Modrinth possível e financiam os pagamentos dos criadores. Nossos parceiros talvez armazenem ou acessem os cookies no aplicativo para personalizar anúncios e medir o desempenho. Você pode recusar ou gerenciar suas preferências abaixo.
+[pt-PT] Os anúncios tornam o Modrinth possível e financiam os pagamentos aos criadores. Os nossos parceiros podem armazenar ou aceder a cookies na aplicação para personalizar anúncios e medir o desempenho.
+[ru-RU] Реклама обеспечивает работу Modrinth и выплаты авторам. Для персонализации и анализа рекламы наши партнёры могут использовать куки. Отказаться и настроить куки можно ниже.
+[sv-SE] Annonser gör Modrinth möjligt och finansierar utbetalningar till skapare. Våra partner kan lagra eller komma åt kakor i appen för att rikta annonser och mäta statistik. Du kan välja bort eller hantera dina inställningar nedan.
+[tr-TR] Reklamlar, Modrinth'i mümkün kılıyor ve içerik üreticilerine yapılan ödemeleri finanse ediyor. Partnerlerimiz, reklamları kişiselleştirmek ve performansı ölçmek amacıyla uygulama içinde çerez depolayabilir veya bunlara erişebilir. Aşağıdan tercihinizi yönetebilir veya vazgeçebilirsiniz.
+[uk-UA] Реклама підтримує існування Modrinth і фінансує виплати творцям. Наші партнери можуть зберігати й отримувати доступ до cookie в застосунку, щоб персоналізувати рекламу та збирати метрики. Ви можете відмовитися від них або керувати налаштуваннями нижче.
+[vi-VN] Quảng cáo giúp Modrinth duy trì hoạt động và chi trả cho nhà sáng tạo. Các đối tác của chúng tôi có thể lưu trữ hoặc truy cập cookie trong ứng dụng để cá nhân hóa quảng cáo và đo lường hiệu quả. Bạn có thể từ chối hoặc quản lý tùy chọn bên dưới.
+[zh-CN] 广告使 Modrinth 得以运营，并为创作者报酬提供资金支持。我们的合作伙伴可能会在应用中存储或访问 Cookie，以便实现广告个性化和效果衡量。您可以在下方选择退出或管理您的偏好设置。
+[zh-TW] 廣告使 Modrinth 得以營運，並為創作者提供收益。我們的合作夥伴可能會在應用程式中儲存或存取 Cookie，以實現個人化廣告並衡量廣告成效。你可以在下方選擇退出或管理偏好設定。
+
+Coverage - 24 / 33 locales
+Missing in - da-DK, fi-FI, fil-PH, id-ID, ms-MY, no-NO, ro-RO, sr-CS, th-TH
+
+
+KEY - app.settings.troubleshooting.report-ad.copied
+================================================================================
+[ar-SA] تم النسخ
+[de-CH] Kopiert
+[de-DE] Kopiert
+[en-US] Copied
+[es-419] Copiado
+[es-ES] Copiado
+[fr-FR] Copié
+[he-IL] מועתק
+[hu-HU] Másolva
+[it-IT] Copiati
+[ja-JP] コピーしました
+[ko-KR] 복사됨
+[nl-NL] Gekopieerd
+[pl-PL] Skopiowano
+[pt-BR] Copiado
+[ru-RU] Скопировано
+[sv-SE] Kopierat
+[tr-TR] Kopyalandı
+[uk-UA] Скопійовано
+[zh-CN] 已复制
+[zh-TW] 已複製
+
+Coverage - 21 / 33 locales
+Missing in - cs-CZ, da-DK, fi-FI, fil-PH, id-ID, ms-MY, no-NO, pt-PT, ro-RO, sr-CS, th-TH, vi-VN
+
+
+KEY - app.settings.troubleshooting.report-ad.copy
+================================================================================
+[ar-SA] نسخ تفاصيل الإعلان
+[de-CH] Details der Werbung kopieren
+[de-DE] Details der Werbung kopieren
+[en-US] Copy ad details
+[es-419] Copiar detalles del anuncio
+[es-ES] Copiar detalles de anuncio
+[fr-FR] Copier les détails de la pub
+[hu-HU] Hírdetési részletek másolása
+[it-IT] Copia info annuncio
+[ja-JP] 広告の詳細をコピー
+[ko-KR] 광고 정보 복사
+[nl-NL] Kopieer advertentiedetails
+[pl-PL] Kopiuj szczegóły reklamy
+[pt-BR] Copiar detalhes do anúncio
+[pt-PT] Copiar detalhes do anúncio
+[ru-RU] Скопировать рекламные данные
+[sv-SE] Kopiera annonsdetaljer
+[tr-TR] Detayları kopyala
+[uk-UA] Скопіювати деталі реклами
+[zh-CN] 复制广告详情
+[zh-TW] 複製廣告詳細資訊
+
+Coverage - 21 / 33 locales
+Missing in - cs-CZ, da-DK, fi-FI, fil-PH, he-IL, id-ID, ms-MY, no-NO, ro-RO, sr-CS, th-TH, vi-VN
+
+
+KEY - app.settings.troubleshooting.report-ad.description
+================================================================================
+[ar-SA] هل رأيت إعلانا غير مناسب أو هجوميا؟ انسخ تفاصيله أثناء عرضها وإرسالها إلى <support> الدعم المتوسط</support>. سنقوم بمراجعتها وإزالتها.
+[de-CH] Du hast eine unangemessene oder anstößige Werbung gesehen? Kopiere die Details, während sie angezeigt wird, und sende sie an den <support>Modrinth-Support</support>. Wir werden diese überprüfen und entfernen.
+[de-DE] Du hast eine unangemessene oder anstößige Werbung gesehen? Kopiere die Details, während sie angezeigt wird, und sende sie an den <support>Modrinth-Support</support>. Wir werden diese überprüfen und entfernen.
+[en-US] Seen an inappropriate or offensive ad? Copy its details while it's showing and send them to <support>Modrinth Support</support>. We'll review it and remove it.
+[es-419] ¿Has detectado un anuncio inapropiado u ofensivo? Copia sus detalles mientras se muestran, y envíalos al <support>soporte de Modrinth</support>. Lo revisaremos y lo eliminaremos.
+[es-ES] ¿Has visto un anuncio inapropiado u ofensivo? Copia sus detalles mientras es visible y envíalos a <support>Modrinth Support</support>. Lo revisaremos y lo borraremos.
+[fr-FR] Vous avez vu une pub inappropriée ou offensante ? Copiez ses détails quand elle est affichée et envoyez-les au <support>Support Modrinth</support>. Nous l'examinerons et la retirons.
+[he-IL] ראיתם מודעה לא הולמת או פוגענית? העתיקו את הפרטים שלה בזמן שהיא מוצגת ושלחו אותם ל-<support>תמיכה של Modrinth</support>. נבדוק אותה ונסיר אותה.
+[hu-HU] Nem megfelelő vagy sértő hirdetést láttál? Másold ki az adatait, amíg megjelenik, majd küldd el a <support>Modrinth ügyfélszolgálatának</support>. Ellenőrizzük, és eltávolítjuk.
+[ja-JP] 不適切または不適切な広告が表示されていますか？表示中にその詳細をコピーし、 <support>Modrinth Support</support>に送信してください。 私たちはそれを確認し削除いたします。
+[ko-KR] 부적절하거나 불쾌감을 주는 광고를 발견하셨나요? 광고가 표시되는 동안 광고 정보를 복사하여 <support>Modrinth 지원팀</support>에 보내 주세요. 검토 후 해당 광고를 삭제하겠습니다.
+[nl-NL] Heb je een ongepaste of aanstootgevende advertentie gezien? Kopieer de details van de advertentie terwijl hij afspeelt en stuur ze naar <support>Modrinth Support</support>. We zullen de advertentie beoordelen en verwijderen als nodig.
+[pl-PL] Widzisz niestosowną lub obraźliwą reklamę? Skopiuj jej szczegóły, gdy jest wyświetlana i wyślij je do <support>obsługi Modrinth</support>. Sprawdzimy i usuniemy ją.
+[pt-BR] Viu um anúncio inadequado ou ofensivo? Copie os detalhes enquanto ele estiver sendo exibido e envie para o <support>Suporte do Modrinth</support>. Analisaremos e removeremos o anúncio.
+[pt-PT] Viu um anúncio inadequado ou ofensivo? Copie os detalhes enquanto o anúncio estiver a ser exibido e envie-os para <support>Apoio ao Cliente da Modrinth</support>. Iremos analisá-lo e removê-lo.
+[ru-RU] Заметили неприемлемую или оскорбительную рекламу? Скопируйте её данные, пока она показывается, и отправьте в <support>поддержку Modrinth</support>. Мы проверим и удалим её.
+[sv-SE] Har du sett en opassande eller kränkande annons? Kopiera dess detaljer medan den visas och skicka dem till <support>Modrinth Support</support>. Vi kommer att granska och ta bort den.
+[uk-UA] Побачили неприйнятну чи образливу рекламу? Скопіюйте її деталі під час її показу та надішліть їх <support>підтримці Modrinth</support>. Ми переглянемо й видалимо її.
+[zh-CN] 看到了不当或冒犯性广告？请在广告显示时复制它的详情，并将其发送到<support>Modrinth支持</support>。我们会审核并移除它。
+[zh-TW] 看到內容不當或冒犯性的廣告嗎？請在廣告出現時複製它的詳細資訊，然後傳送給 <support>Modrinth 客服</support>。我們將進行審查並將其移除。
+
+Coverage - 20 / 33 locales
+Missing in - cs-CZ, da-DK, fi-FI, fil-PH, id-ID, it-IT, ms-MY, no-NO, ro-RO, sr-CS, th-TH, tr-TR, vi-VN
+
+
+KEY - app.settings.troubleshooting.report-ad.no-ad.text
+================================================================================
+[ar-SA] انتظر لتحميل الإعلان، ثم حاول مرة أخرى.
+[de-CH] Warte, bis die Werbung geladen ist, und versuche es dann erneut.
+[de-DE] Warte, bis die Werbung geladen ist, und versuche es dann erneut.
+[en-US] Wait for the ad to load, then try again.
+[es-419] Espere a que se cargue el anuncio y vuelva a intentarlo.
+[es-ES] Espera que cargue el anuncio, luego vuelve a intentarlo.
+[fr-FR] Attendez que la pub soit chargée, puis réessayez.
+[hu-HU] Várd meg amíg a hirdetés betölt, és próbáld újra.
+[it-IT] Attendi che l'annuncio carichi, poi riprova.
+[ja-JP] 広告が読み込まれるのを待ち、もう一度やり直してください。
+[ko-KR] 광고를 불러올 때까지 기다린 후 다시 시도하세요.
+[nl-NL] Wacht totdat de advertentie geladen is en probeer het dan opnieuw.
+[pl-PL] Poczekaj, aż reklama zostanie załadowana i spróbuj ponownie.
+[pt-BR] Aguarde o anúncio carregar e tente novamente.
+[ru-RU] Дождитесь загрузки рекламы и попробуйте снова.
+[sv-SE] Vänta på att annonsen läser in, försök sedan igen.
+[uk-UA] Дочекайтеся завантаження реклами, тоді спробуйте ще раз.
+[zh-CN] 请等待广告加载后再试。
+[zh-TW] 請等待廣告載入完畢，然後再試一次。
+
+Coverage - 19 / 33 locales
+Missing in - cs-CZ, da-DK, fi-FI, fil-PH, he-IL, id-ID, ms-MY, no-NO, pt-PT, ro-RO, sr-CS, th-TH, tr-TR, vi-VN
+
+
+KEY - app.settings.troubleshooting.report-ad.no-ad.title
+================================================================================
+[ar-SA] لا توجد إعلانات
+[de-CH] Keine Werbung gefunden
+[de-DE] Keine Werbung gefunden
+[en-US] No ad found
+[es-419] No se encontró el anuncio
+[es-ES] Ningún anuncio encontrado
+[fr-FR] Aucune publicité trouvée
+[hu-HU] Nem találtunk hirdetést
+[it-IT] Nessun annuncio trovato
+[ja-JP] 広告が見つかりません
+[ko-KR] 광고를 찾을 수 없음
+[nl-NL] Geen advertentie gevonden
+[pl-PL] Nie znaleziono reklamy
+[pt-BR] Nenhum anúncio encontrado
+[ru-RU] Реклама не найдена
+[sv-SE] Ingen annons hittades
+[uk-UA] Не знайдено жодної реклами
+[zh-CN] 未找到广告
+[zh-TW] 找不到廣告
+
+Coverage - 19 / 33 locales
+Missing in - cs-CZ, da-DK, fi-FI, fil-PH, he-IL, id-ID, ms-MY, no-NO, pt-PT, ro-RO, sr-CS, th-TH, tr-TR, vi-VN
+
+
+KEY - app.settings.troubleshooting.report-ad.title
+================================================================================
+[ar-SA] الإبلاغ عن إعلان
+[de-CH] Werbung melden
+[de-DE] Werbung melden
+[en-US] Report an ad
+[es-419] Reportar un anuncio
+[es-ES] Denunciar un anuncio
+[fr-FR] Signaler une publicité
+[hu-HU] Hirdetés jelentése
+[it-IT] Segnala un annuncio
+[ja-JP] 広告を報告
+[ko-KR] 광고 신고
+[nl-NL] Meld een reclame
+[pl-PL] Zgłoś reklamę
+[pt-BR] Denunciar anúncio
+[pt-PT] Denunciar um anúncio
+[ru-RU] Пожаловаться на рекламу
+[sv-SE] Rapportera en annons
+[uk-UA] Поскаржитися на рекламу
+[zh-CN] 举报广告
+[zh-TW] 檢舉廣告
+
+Coverage - 20 / 33 locales
+Missing in - cs-CZ, da-DK, fi-FI, fil-PH, he-IL, id-ID, ms-MY, no-NO, ro-RO, sr-CS, th-TH, tr-TR, vi-VN
+
+
+KEY - app.sidebar.hide-ads
+================================================================================
+[ru-RU] Скрыть рекламу
+
+Coverage - 1 / 33 locales
+Missing in - ar-SA, cs-CZ, da-DK, de-CH, de-DE, en-US, es-419, es-ES, fi-FI, fil-PH, fr-FR, he-IL, hu-HU, id-ID, it-IT, ja-JP, ko-KR, ms-MY, nl-NL, no-NO, pl-PL, pt-BR, pt-PT, ro-RO, sr-CS, sv-SE, th-TH, tr-TR, uk-UA, vi-VN, zh-CN, zh-TW
+
+
+KEY - app.sidebar.hide-ads-cancel
+================================================================================
+[ru-RU] Оставить рекламу
+
+Coverage - 1 / 33 locales
+Missing in - ar-SA, cs-CZ, da-DK, de-CH, de-DE, en-US, es-419, es-ES, fi-FI, fil-PH, fr-FR, he-IL, hu-HU, id-ID, it-IT, ja-JP, ko-KR, ms-MY, nl-NL, no-NO, pl-PL, pt-BR, pt-PT, ro-RO, sr-CS, sv-SE, th-TH, tr-TR, uk-UA, vi-VN, zh-CN, zh-TW
+
+
+KEY - app.sidebar.hide-ads-confirm
+================================================================================
+[ru-RU] Скрыть в любом случае
+
+Coverage - 1 / 33 locales
+Missing in - ar-SA, cs-CZ, da-DK, de-CH, de-DE, en-US, es-419, es-ES, fi-FI, fil-PH, fr-FR, he-IL, hu-HU, id-ID, it-IT, ja-JP, ko-KR, ms-MY, nl-NL, no-NO, pl-PL, pt-BR, pt-PT, ro-RO, sr-CS, sv-SE, th-TH, tr-TR, uk-UA, vi-VN, zh-CN, zh-TW
+
+
+KEY - app.sidebar.hide-ads-warning.message
+================================================================================
+[ru-RU] Большая часть дохода с рекламы идёт создателям контента. Скрывая рекламу, вы снижаете их доход. Рассмотрите возможность перехода на Modrinth+, чтобы поддержать платформу без рекламы.
+
+Coverage - 1 / 33 locales
+Missing in - ar-SA, cs-CZ, da-DK, de-CH, de-DE, en-US, es-419, es-ES, fi-FI, fil-PH, fr-FR, he-IL, hu-HU, id-ID, it-IT, ja-JP, ko-KR, ms-MY, nl-NL, no-NO, pl-PL, pt-BR, pt-PT, ro-RO, sr-CS, sv-SE, th-TH, tr-TR, uk-UA, vi-VN, zh-CN, zh-TW
+
+
+KEY - app.sidebar.hide-ads-warning.title
+================================================================================
+[ru-RU] Поддержите создателей контента
+
+Coverage - 1 / 33 locales
+Missing in - ar-SA, cs-CZ, da-DK, de-CH, de-DE, en-US, es-419, es-ES, fi-FI, fil-PH, fr-FR, he-IL, hu-HU, id-ID, it-IT, ja-JP, ko-KR, ms-MY, nl-NL, no-NO, pl-PL, pt-BR, pt-PT, ro-RO, sr-CS, sv-SE, th-TH, tr-TR, uk-UA, vi-VN, zh-CN, zh-TW
+
+
+MISSING KEYS BY LOCALE
+--------------------------------------------------------------------------------
+
+
+ar-SA (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+cs-CZ (missing 13 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+da-DK (missing 15 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+de-CH (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+de-DE (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+en-US (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+es-419 (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+es-ES (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+fi-FI (missing 15 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+fil-PH (missing 15 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+fr-FR (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+he-IL (missing 11 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+hu-HU (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+id-ID (missing 16 / 20 keys)
+  - app.ads-consent.body
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+it-IT (missing 8 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.settings.troubleshooting.report-ad.description
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+ja-JP (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+ko-KR (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+ms-MY (missing 20 / 20 keys)
+  - app.ads-consent.accept
+  - app.ads-consent.body
+  - app.ads-consent.manage
+  - app.ads-consent.reject
+  - app.ads-consent.title
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+nl-NL (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+no-NO (missing 15 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+pl-PL (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+pt-BR (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+pt-PT (missing 10 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+ro-RO (missing 15 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+ru-RU - COMPLETE (all keys present)
+
+sr-CS (missing 15 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+sv-SE (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+th-TH (missing 15 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.nav.upgrade-to-modrinth-plus
+  - app.settings.privacy.ads-consent.intro
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+tr-TR (missing 11 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+uk-UA (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+vi-VN (missing 13 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.settings.troubleshooting.report-ad.copied
+  - app.settings.troubleshooting.report-ad.copy
+  - app.settings.troubleshooting.report-ad.description
+  - app.settings.troubleshooting.report-ad.no-ad.text
+  - app.settings.troubleshooting.report-ad.no-ad.title
+  - app.settings.troubleshooting.report-ad.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+zh-CN (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+zh-TW (missing 7 / 20 keys)
+  - app.features-settings.hide-ads.description
+  - app.features-settings.hide-ads.title
+  - app.sidebar.hide-ads
+  - app.sidebar.hide-ads-cancel
+  - app.sidebar.hide-ads-confirm
+  - app.sidebar.hide-ads-warning.message
+  - app.sidebar.hide-ads-warning.title
+
+
+================================================================================
+END OF REPORT
+================================================================================

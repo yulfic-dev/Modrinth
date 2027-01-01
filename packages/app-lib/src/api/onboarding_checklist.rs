@@ -2,7 +2,7 @@ use crate::State;
 use crate::event::emit::emit_onboarding_checklist;
 use crate::state::{
     OnboardingChecklist, OnboardingChecklistItem, get_onboarding_checklist,
-    mark_onboarding_checklist_item, hide_onboarding_checklist,
+    hide_onboarding_checklist, mark_onboarding_checklist_item,
 };
 
 #[tracing::instrument]
